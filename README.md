@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 \# SignalOps AI
@@ -78,3 +79,7 @@ To be decided.
 
 
 
+=======
+# signalops-ai
+Intelligent Observability &amp; AIOps Platform with Kafka-based alert correlation, AI-powered Root Cause Analysis, RAG, and human-approved remediation.
+>>>>>>> eb6a325d39c4f213868ac671b076f03cd483b00b
